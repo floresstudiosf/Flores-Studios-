@@ -1,16 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>FLORES STUDIOS | Contacto</title>
 
 <style>
-
-/* CONFIGURACIÓN GENERAL */
-
 * {
     margin: 0;
     padding: 0;
@@ -19,328 +15,553 @@
 
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
-
     background:
-    radial-gradient(circle at top right, #17618a, transparent 40%),
-    linear-gradient(135deg, #07111f, #102d49, #07111f);
-
+        radial-gradient(circle at top right, #17618a, transparent 40%),
+        linear-gradient(135deg, #07111f, #102d49, #07111f);
     min-height: 100vh;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     padding: 20px;
 }
-
-/* CUADRO BLANCO */
 
 .contenedor {
     width: 100%;
     max-width: 480px;
-
-    background: #ffffff;
-
+    background: #fff;
     border-radius: 22px;
-
     padding: 35px;
-
-    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
-
-    animation: aparecer 0.8s ease;
+    box-shadow: 0 20px 60px rgba(0,0,0,.4);
+    animation: aparecer .8s ease;
 }
-
-/* ANIMACIÓN */
 
 @keyframes aparecer {
     from {
         opacity: 0;
         transform: translateY(25px);
     }
-
     to {
         opacity: 1;
         transform: translateY(0);
     }
 }
 
-/* LOGOTIPO */
-
 .logo {
     text-align: center;
-    margin-bottom: 15px;
 }
 
 .logo h2 {
-    font-size: 32px;
-    letter-spacing: 3px;
-    color: #102d49;
+    color: #17618a;
+    font-size: 27px;
     font-weight: 800;
+    letter-spacing: 1px;
 }
 
-.logo span {
-    color: #16b978;
+.logo h2 span {
+    color: #16a085;
 }
 
 .logo p {
-    color: #8493a2;
+    color: #777;
     font-size: 10px;
-    letter-spacing: 4px;
-    margin-top: 8px;
-    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 5px;
 }
-
-/* LÍNEA DECORATIVA */
 
 .linea {
-    width: 65px;
     height: 4px;
-
-    background: linear-gradient(90deg,#16b978,#00a7c7);
-
-    border-radius: 20px;
-
-    margin: 20px auto 25px;
+    width: 70px;
+    background: linear-gradient(90deg, #16a085, #17618a);
+    border-radius: 10px;
+    margin: 20px auto;
 }
-
-/* TÍTULO */
 
 h1 {
     text-align: center;
     color: #102d49;
-    font-size: 26px;
-    margin-bottom: 10px;
+    font-size: 27px;
+    margin-bottom: 8px;
 }
 
 .subtitulo {
     text-align: center;
-    color: #7b8794;
+    color: #777;
     font-size: 14px;
-    line-height: 1.6;
     margin-bottom: 25px;
 }
 
-/* CAMPOS */
-
 .campo {
-    margin-bottom: 17px;
+    margin-bottom: 18px;
 }
 
 label {
     display: block;
-
     font-size: 12px;
-    font-weight: bold;
-
+    font-weight: 700;
     color: #34495e;
-
-    margin-bottom: 8px;
+    margin-bottom: 7px;
 }
 
-input,
-textarea {
+input, textarea {
     width: 100%;
-
-    padding: 14px;
-
-    border: 1px solid #dce3e9;
+    padding: 13px;
+    border: 1px solid #ddd;
     border-radius: 10px;
-
-    background: #f8fafc;
-
+    outline: none;
     font-size: 14px;
     font-family: inherit;
-
-    outline: none;
-
-    transition: 0.3s;
+    transition: .3s;
 }
 
-input:focus,
-textarea:focus {
-    border-color: #16b978;
-
-    background: white;
-
-    box-shadow: 0 0 0 3px rgba(22,185,120,0.12);
+input:focus, textarea:focus {
+    border-color: #16a085;
+    box-shadow: 0 0 0 3px rgba(22,160,133,.12);
 }
 
 textarea {
-    height: 110px;
     resize: vertical;
+    min-height: 100px;
 }
-
-/* BOTÓN WHATSAPP */
 
 .boton {
     width: 100%;
-
     padding: 15px;
-
-    background: linear-gradient(135deg,#25D366,#16b978);
-
     border: none;
-    border-radius: 11px;
-
+    border-radius: 10px;
+    background: #16a34a;
     color: white;
-
     font-size: 15px;
-    font-weight: 800;
-
+    font-weight: 700;
     cursor: pointer;
-
     display: flex;
-    justify-content: center;
     align-items: center;
-
+    justify-content: center;
     gap: 10px;
-
-    transition: 0.3s;
-
-    box-shadow: 0 7px 18px rgba(37,211,102,0.25);
+    transition: .3s;
 }
 
 .boton:hover {
-    transform: translateY(-3px);
-
-    box-shadow: 0 10px 25px rgba(37,211,102,0.35);
+    background: #12813c;
+    transform: translateY(-2px);
 }
 
 .boton img {
-    width: 27px;
-    height: 27px;
+    width: 22px;
+    height: 22px;
 }
 
-/* INFORMACIÓN */
+.boton:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+    transform: none;
+    opacity: .7;
+}
 
 .info {
-    margin-top: 18px;
-
     text-align: center;
-
-    padding: 12px;
-
-    background: #f0f8f5;
-
-    border-radius: 10px;
-
-    color: #287b5b;
-
+    color: #16a085;
     font-size: 12px;
+    margin-top: 17px;
 }
-
-/* PIE DE PÁGINA */
 
 footer {
     text-align: center;
-
-    color: #9ba5ae;
-
-    font-size: 10px;
-
+    color: #999;
+    font-size: 11px;
     margin-top: 22px;
 }
 
-/* RESPONSIVE */
+/* REDES SOCIALES */
+.redes {
+    border-top: 1px solid #e5e7eb;
+    margin-top: 24px;
+    padding-top: 20px;
+}
 
-@media(max-width: 500px) {
+.redes-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    gap: 10px;
+}
 
+.redes-titulo h3 {
+    color: #102d49;
+    font-size: 15px;
+    margin: 0;
+}
+
+.flecha-redes {
+    font-size: 25px;
+    color: #17618a;
+    transition: transform .3s ease;
+    line-height: 1;
+}
+
+.redes.abierto .flecha-redes {
+    transform: rotate(180deg);
+}
+
+.redes-contenido {
+    display: none;
+    margin-top: 18px;
+}
+
+.redes.abierto .redes-contenido {
+    display: block;
+}
+
+.redes .ayuda {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 16px;
+    line-height: 1.5;
+}
+
+.redes .campo {
+    margin-bottom: 13px;
+}
+
+.estado {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+    min-height: 16px;
+    font-weight: 600;
+}
+
+.valido {
+    color: #16a34a;
+}
+
+.invalido {
+    color: #dc2626;
+}
+
+.boton-verificar {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    background: #17618a;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.boton-verificar:hover {
+    background: #104969;
+}
+
+.boton-verificar:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.progreso-contenedor {
+    margin-top: 15px;
+    display: none;
+}
+
+.progreso-fondo {
+    width: 100%;
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progreso-barra {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #16a085, #22c55e);
+    border-radius: 20px;
+    transition: width .3s ease;
+}
+
+.progreso-texto {
+    text-align: center;
+    font-size: 12px;
+    color: #555;
+    margin-top: 7px;
+}
+
+.resultado {
+    font-size: 13px;
+    text-align: center;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+/* AVISO AUTOMÁTICO */
+.aviso {
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translate(-50%, -20px);
+    width: calc(100% - 30px);
+    max-width: 430px;
+    background: #102d49;
+    color: white;
+    padding: 14px 18px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.25);
+    font-size: 13px;
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: .4s;
+    z-index: 1000;
+}
+
+.aviso.mostrar {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+
+/* VENTANA DE CONFIRMACIÓN */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    z-index: 2000;
+}
+
+.modal.mostrar {
+    display: flex;
+}
+
+.modal-contenido {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    max-height: 85vh;
+    overflow-y: auto;
+    animation: aparecer .3s ease;
+}
+
+.modal-contenido h2 {
+    color: #102d49;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.modal-contenido p {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.resumen {
+    background: #f3f6f8;
+    border-radius: 10px;
+    padding: 13px;
+    margin-bottom: 18px;
+    overflow-wrap: anywhere;
+}
+
+.resumen div {
+    font-size: 13px;
+    margin-bottom: 9px;
+    color: #34495e;
+}
+
+.resumen div:last-child {
+    margin-bottom: 0;
+}
+
+.botones-modal {
+    display: flex;
+    gap: 10px;
+}
+
+.confirmar, .cancelar {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.confirmar {
+    background: #16a34a;
+}
+
+.cancelar {
+    background: #64748b;
+}
+
+@media(max-width:500px) {
     .contenedor {
-        padding: 28px 22px;
-        max-width: 400px;
+        padding: 25px 20px;
     }
 
     .logo h2 {
-        font-size: 27px;
+        font-size: 24px;
     }
-
-    h1 {
-        font-size: 23px;
-    }
-
 }
-
 </style>
 </head>
 
 <body>
 
+<div class="aviso mostrar" id="aviso">
+    ¡Bienvenido a FLORES STUDIOS! Completa tus datos y verifica tus redes sociales antes de enviar.
+</div>
+
 <div class="contenedor">
 
-    <!-- LOGOTIPO -->
-
     <div class="logo">
-
         <h2>FLORES <span>STUDIOS</span></h2>
-
         <p>CREATIVIDAD • INNOVACIÓN • CALIDAD</p>
-
     </div>
 
     <div class="linea"></div>
 
-    <!-- TÍTULO -->
-
     <h1>¡Contáctame!</h1>
 
     <p class="subtitulo">
-        Estamos listos para escucharte.
-        Envíanos tu consulta directamente por WhatsApp.
+        Estamos listos para ayudarte. Completa tus datos y nos comunicaremos contigo.
     </p>
-
-    <!-- FORMULARIO -->
 
     <form id="contacto">
 
         <div class="campo">
-
             <label for="nombre">NOMBRE COMPLETO</label>
-
             <input
                 type="text"
                 id="nombre"
-                placeholder="Escribe tu nombre"
+                placeholder="Ingresa tu nombre completo"
                 required
             >
-
         </div>
 
         <div class="campo">
-
-            <label for="correo">CORREO ELECTRÓNICO</label>
-
+            <label for="telefonoCliente">NÚMERO DE TELÉFONO</label>
             <input
-                type="email"
-                id="correo"
-                placeholder="ejemplo@gmail.com"
+                type="tel"
+                id="telefonoCliente"
+                placeholder="Ingresa tu número de teléfono"
+                inputmode="tel"
                 required
             >
-
         </div>
 
         <div class="campo">
-
             <label for="descripcion">DESCRIPCIÓN</label>
-
             <textarea
                 id="descripcion"
-                placeholder="Cuéntanos qué necesitas..."
+                placeholder="Escribe tu mensaje aquí..."
                 required
             ></textarea>
-
         </div>
 
-        <!-- BOTÓN WHATSAPP -->
+        <!-- SECCIÓN DESPLEGABLE DE REDES -->
+        <div class="redes" id="seccionRedes">
 
-        <button type="submit" class="boton">
+            <div
+                class="redes-titulo"
+                id="abrirRedes"
+                role="button"
+                tabindex="0"
+                aria-expanded="false"
+                aria-controls="contenidoRedes"
+            >
+                <h3>VERIFICACIÓN DE REDES SOCIALES</h3>
+                <span class="flecha-redes" aria-hidden="true">⌄</span>
+            </div>
 
+            <div class="redes-contenido" id="contenidoRedes">
+
+                <p class="ayuda">
+                    Introduce los enlaces de tus cuatro redes sociales.
+                    Después pulsa el botón para verificarlos todos.
+                </p>
+
+                <div class="campo">
+                    <label for="facebook">FACEBOOK</label>
+                    <input
+                        type="url"
+                        id="facebook"
+                        placeholder="https://www.facebook.com/tu.pagina"
+                        required
+                    >
+                    <span class="estado" id="estado-facebook"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="tiktok">TIKTOK</label>
+                    <input
+                        type="url"
+                        id="tiktok"
+                        placeholder="https://www.tiktok.com/@usuario"
+                        required
+                    >
+                    <span class="estado" id="estado-tiktok"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="youtube">YOUTUBE</label>
+                    <input
+                        type="url"
+                        id="youtube"
+                        placeholder="https://www.youtube.com/@canal"
+                        required
+                    >
+                    <span class="estado" id="estado-youtube"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="instagram">INSTAGRAM</label>
+                    <input
+                        type="url"
+                        id="instagram"
+                        placeholder="https://www.instagram.com/usuario"
+                        required
+                    >
+                    <span class="estado" id="estado-instagram"></span>
+                </div>
+
+                <button
+                    type="button"
+                    class="boton-verificar"
+                    id="verificarRedes"
+                >
+                    VERIFICAR REDES SOCIALES
+                </button>
+
+                <div class="progreso-contenedor" id="progresoContenedor">
+                    <div class="progreso-fondo">
+                        <div class="progreso-barra" id="barra"></div>
+                    </div>
+                    <div class="progreso-texto" id="porcentaje">0%</div>
+                </div>
+
+                <div class="resultado" id="resultado"></div>
+
+            </div>
+        </div>
+
+        <br>
+
+        <button type="submit" class="boton" id="enviar" disabled>
             <img
                 src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
                 alt="WhatsApp"
             >
-
             ENVIAR MENSAJE
-
         </button>
 
     </form>
@@ -350,48 +571,407 @@ footer {
     </div>
 
     <footer>
-        © 2026 FLORES STUDIOS | TODOS LOS DERECHOS RESERVADOS
+        © 2026 FLORES STUDIOS - Todos los derechos reservados
     </footer>
 
 </div>
 
-<!-- CONEXIÓN WHATSAPP -->
+<!-- VENTANA DE CONFIRMACIÓN -->
+<div class="modal" id="modal">
+    <div
+        class="modal-contenido"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="tituloModal"
+    >
+        <h2 id="tituloModal">Confirmar envío</h2>
+        <p>Revisa tus datos antes de continuar a WhatsApp.</p>
+
+        <div class="resumen" id="resumen"></div>
+
+        <div class="botones-modal">
+            <button class="cancelar" type="button" id="cancelar">
+                CANCELAR
+            </button>
+
+            <button class="confirmar" type="button" id="confirmar">
+                CONFIRMAR
+            </button>
+        </div>
+    </div>
+</div>
 
 <script>
+const formulario = document.getElementById("contacto");
+const botonVerificar = document.getElementById("verificarRedes");
+const botonEnviar = document.getElementById("enviar");
 
-document.getElementById("contacto").addEventListener("submit", function(event) {
+const seccionRedes = document.getElementById("seccionRedes");
+const abrirRedes = document.getElementById("abrirRedes");
 
+let verificacionCompleta = false;
+let enlacesVerificados = {};
+let procesoVerificacion = false;
+
+/* ABRIR Y CERRAR REDES SOCIALES */
+function alternarRedes() {
+    const abierto = seccionRedes.classList.toggle("abierto");
+    abrirRedes.setAttribute("aria-expanded", String(abierto));
+}
+
+abrirRedes.addEventListener("click", alternarRedes);
+
+abrirRedes.addEventListener("keydown", function(event) {
+    if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        alternarRedes();
+    }
+});
+
+const redes = [
+    {
+        id: "facebook",
+        estado: "estado-facebook",
+        nombre: "Facebook",
+        dominios: [
+            "facebook.com",
+            "www.facebook.com",
+            "m.facebook.com",
+            "fb.com",
+            "www.fb.com"
+        ]
+    },
+    {
+        id: "tiktok",
+        estado: "estado-tiktok",
+        nombre: "TikTok",
+        dominios: [
+            "tiktok.com",
+            "www.tiktok.com",
+            "m.tiktok.com"
+        ]
+    },
+    {
+        id: "youtube",
+        estado: "estado-youtube",
+        nombre: "YouTube",
+        dominios: [
+            "youtube.com",
+            "www.youtube.com",
+            "m.youtube.com",
+            "youtu.be",
+            "www.youtu.be"
+        ]
+    },
+    {
+        id: "instagram",
+        estado: "estado-instagram",
+        nombre: "Instagram",
+        dominios: [
+            "instagram.com",
+            "www.instagram.com"
+        ]
+    }
+];
+
+function validarEnlace(valor, dominios) {
+    try {
+        const url = new URL(valor.trim());
+
+        if (url.protocol !== "https:" && url.protocol !== "http:") {
+            return false;
+        }
+
+        if (url.username || url.password) {
+            return false;
+        }
+
+        const host = url.hostname.toLowerCase();
+
+        if (!dominios.includes(host)) {
+            return false;
+        }
+
+        if (!url.pathname || url.pathname === "/") {
+            return false;
+        }
+
+        return true;
+
+    } catch (error) {
+        return false;
+    }
+}
+
+/* REINICIAR VERIFICACIÓN SI CAMBIA UN ENLACE */
+function invalidarVerificacion() {
+    verificacionCompleta = false;
+    enlacesVerificados = {};
+    botonEnviar.disabled = true;
+
+    redes.forEach(red => {
+        const estado = document.getElementById(red.estado);
+        estado.textContent = "";
+        estado.className = "estado";
+    });
+
+    document.getElementById("progresoContenedor").style.display = "none";
+    document.getElementById("barra").style.width = "0%";
+    document.getElementById("porcentaje").textContent = "0%";
+
+    const resultado = document.getElementById("resultado");
+    resultado.textContent =
+        "Los enlaces cambiaron. Debes verificarlos nuevamente.";
+    resultado.className = "resultado invalido";
+}
+
+redes.forEach(red => {
+    document.getElementById(red.id).addEventListener("input", function() {
+        if (!procesoVerificacion) {
+            invalidarVerificacion();
+        }
+    });
+});
+
+/* VERIFICAR LAS CUATRO REDES */
+botonVerificar.addEventListener("click", async function() {
+
+    if (procesoVerificacion) return;
+
+    const camposCompletos = redes.every(red =>
+        document.getElementById(red.id).value.trim() !== ""
+    );
+
+    if (!camposCompletos) {
+        alert("Completa los cuatro enlaces de tus redes sociales.");
+        return;
+    }
+
+    procesoVerificacion = true;
+    invalidarVerificacion();
+
+    botonVerificar.disabled = true;
+    botonVerificar.textContent = "VERIFICANDO...";
+
+    const contenedorProgreso =
+        document.getElementById("progresoContenedor");
+
+    const barra = document.getElementById("barra");
+    const porcentaje = document.getElementById("porcentaje");
+    const resultado = document.getElementById("resultado");
+
+    contenedorProgreso.style.display = "block";
+    resultado.textContent = "Revisando tus enlaces...";
+    resultado.className = "resultado";
+
+    let correctos = 0;
+
+    for (let i = 0; i < redes.length; i++) {
+
+        const red = redes[i];
+        const campo = document.getElementById(red.id);
+        const estado = document.getElementById(red.estado);
+
+        await new Promise(resolve => setTimeout(resolve, 450));
+
+        const esValido = validarEnlace(
+            campo.value,
+            red.dominios
+        );
+
+        if (esValido) {
+            estado.textContent = "✓ Verificado";
+            estado.className = "estado valido";
+            correctos++;
+        } else {
+            estado.textContent = "✗ Enlace incorrecto";
+            estado.className = "estado invalido";
+        }
+
+        const avance = Math.round(
+            ((i + 1) / redes.length) * 100
+        );
+
+        barra.style.width = avance + "%";
+        porcentaje.textContent = avance + "%";
+    }
+
+    enlacesVerificados = {};
+
+    redes.forEach(red => {
+        enlacesVerificados[red.id] =
+            document.getElementById(red.id).value.trim();
+    });
+
+    if (correctos === redes.length) {
+
+        verificacionCompleta = true;
+        botonEnviar.disabled = false;
+
+        resultado.textContent =
+            "✓ ¡Las cuatro redes tienen enlaces válidos!";
+
+        resultado.className = "resultado valido";
+
+    } else {
+
+        verificacionCompleta = false;
+        botonEnviar.disabled = true;
+
+        resultado.textContent =
+            "✗ Hay enlaces incorrectos. Corrígelos y verifica nuevamente.";
+
+        resultado.className = "resultado invalido";
+    }
+
+    procesoVerificacion = false;
+    botonVerificar.disabled = false;
+    botonVerificar.textContent = "VERIFICAR REDES SOCIALES";
+});
+
+/* VENTANA DE CONFIRMACIÓN */
+const modal = document.getElementById("modal");
+
+formulario.addEventListener("submit", function(event) {
     event.preventDefault();
 
-    const nombre = document.getElementById("nombre").value.trim();
+    if (!formulario.reportValidity()) {
+        return;
+    }
 
-    const correo = document.getElementById("correo").value.trim();
+    if (!verificacionCompleta) {
+        alert(
+            "Primero debes verificar correctamente las cuatro redes sociales."
+        );
 
-    const descripcion = document.getElementById("descripcion").value.trim();
+        seccionRedes.classList.add("abierto");
+        abrirRedes.setAttribute("aria-expanded", "true");
 
-    if (!nombre || !correo || !descripcion) {
-
-        alert("Por favor, completa todos los campos.");
+        seccionRedes.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
 
         return;
     }
 
-    const telefono = "51935068443";
+    const enlacesActuales = {};
+
+    redes.forEach(red => {
+        enlacesActuales[red.id] =
+            document.getElementById(red.id).value.trim();
+    });
+
+    if (JSON.stringify(enlacesActuales) !== JSON.stringify(enlacesVerificados)) {
+        invalidarVerificacion();
+
+        alert("Los enlaces cambiaron. Debes verificarlos nuevamente.");
+        return;
+    }
+
+    const nombre = document.getElementById("nombre").value.trim();
+    const telefonoCliente =
+        document.getElementById("telefonoCliente").value.trim();
+    const descripcion =
+        document.getElementById("descripcion").value.trim();
+
+    const resumen = document.getElementById("resumen");
+    resumen.replaceChildren();
+
+    const datos = [
+        ["Nombre", nombre],
+        ["Teléfono", telefonoCliente],
+        ["Descripción", descripcion],
+        ["Facebook", enlacesActuales.facebook],
+        ["TikTok", enlacesActuales.tiktok],
+        ["YouTube", enlacesActuales.youtube],
+        ["Instagram", enlacesActuales.instagram]
+    ];
+
+    datos.forEach(([etiqueta, valor]) => {
+        const fila = document.createElement("div");
+        const fuerte = document.createElement("strong");
+
+        fuerte.textContent = etiqueta + ": ";
+        fila.appendChild(fuerte);
+        fila.appendChild(document.createTextNode(valor));
+
+        resumen.appendChild(fila);
+    });
+
+    modal.classList.add("mostrar");
+});
+
+document.getElementById("cancelar").addEventListener("click", function() {
+    modal.classList.remove("mostrar");
+});
+
+/* CONFIRMAR Y ABRIR WHATSAPP */
+document.getElementById("confirmar").addEventListener("click", function() {
+
+    if (!verificacionCompleta) {
+        alert("Debes verificar nuevamente tus redes sociales.");
+        modal.classList.remove("mostrar");
+        return;
+    }
+
+    const nombre = document.getElementById("nombre").value.trim();
+    const telefonoCliente =
+        document.getElementById("telefonoCliente").value.trim();
+    const descripcion =
+        document.getElementById("descripcion").value.trim();
+
+    const facebook = document.getElementById("facebook").value.trim();
+    const tiktok = document.getElementById("tiktok").value.trim();
+    const youtube = document.getElementById("youtube").value.trim();
+    const instagram = document.getElementById("instagram").value.trim();
+
+    const numeroWhatsApp = "51935068443";
 
     const mensaje =
-        "¡Hola FLORES STUDIOS! 👋\n\n" +
-        "👤 Nombre: " + nombre + "\n" +
-        "📧 Correo: " + correo + "\n" +
-        "📝 Descripción: " + descripcion;
+`¡Hola FLORES STUDIOS!
+
+DATOS DEL CLIENTE
+
+Nombre: ${nombre}
+Teléfono: ${telefonoCliente}
+
+DESCRIPCIÓN:
+${descripcion}
+
+REDES SOCIALES:
+
+Facebook: ${facebook}
+TikTok: ${tiktok}
+YouTube: ${youtube}
+Instagram: ${instagram}
+
+Estado: Redes sociales verificadas.
+
+Gracias.`;
 
     const enlace =
-        "https://wa.me/" + telefono +
+        "https://wa.me/" + numeroWhatsApp +
         "?text=" + encodeURIComponent(mensaje);
 
     window.location.href = enlace;
-
 });
 
+/* CERRAR MODAL CON ESCAPE */
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        modal.classList.remove("mostrar");
+    }
+});
+
+/* AVISO AUTOMÁTICO DE 5 SEGUNDOS */
+window.addEventListener("load", function() {
+    const aviso = document.getElementById("aviso");
+
+    setTimeout(function() {
+        aviso.classList.remove("mostrar");
+    }, 5000);
+});
 </script>
 
 </body>
