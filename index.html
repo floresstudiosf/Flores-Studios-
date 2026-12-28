@@ -191,6 +191,59 @@ main{width:min(1120px,calc(100% - 30px));margin-inline:auto}
 
 .platforms-support-copy{max-width:820px;margin:10px auto 18px;padding:0 18px;text-align:center;color:rgba(255,255,255,.82);font-size:clamp(13px,1.25vw,16px);font-weight:400;line-height:1.6;letter-spacing:.015em}
 @media(max-width:600px){.platforms-support-copy{font-size:13px;line-height:1.5;margin:8px auto 14px;padding:0 16px}}
+
+/* Compatibilidad reforzada del carrusel en PC, portátiles y móviles */
+.platform-original-row{
+  display:flex!important;
+  position:relative!important;
+  width:100%!important;
+  max-width:1180px!important;
+  overflow:hidden!important;
+  flex-wrap:nowrap!important;
+  justify-content:flex-start!important;
+  align-items:center!important;
+  isolation:isolate;
+}
+.platform-original-track{
+  display:flex!important;
+  flex:0 0 100%!important;
+  width:100%!important;
+  min-width:100%!important;
+  box-sizing:border-box!important;
+  flex-wrap:nowrap!important;
+  align-items:center!important;
+  justify-content:space-evenly!important;
+  animation:originalPlatformScroll 28s linear infinite!important;
+  -webkit-animation:originalPlatformScroll 28s linear infinite!important;
+  will-change:transform;
+}
+.platform-original-row .platform-original-logo{
+  flex:0 0 auto!important;
+  width:clamp(105px,13vw,175px)!important;
+  max-width:17%!important;
+  height:auto!important;
+  object-fit:contain!important;
+}
+@keyframes originalPlatformScroll{
+  0%{transform:translate3d(0,0,0)}
+  100%{transform:translate3d(-100%,0,0)}
+}
+@-webkit-keyframes originalPlatformScroll{
+  0%{-webkit-transform:translate3d(0,0,0)}
+  100%{-webkit-transform:translate3d(-100%,0,0)}
+}
+@media(min-width:601px){
+  .platform-original-row{min-height:100px!important}
+  .platform-original-track{animation-duration:28s!important;-webkit-animation-duration:28s!important}
+  .platform-original-row:hover .platform-original-track{
+    animation-play-state:paused!important;
+    -webkit-animation-play-state:paused!important;
+  }
+}
+@media(max-width:600px){
+  .platform-original-track{gap:6px!important;animation-duration:24s!important;-webkit-animation-duration:24s!important}
+  .platform-original-row .platform-original-logo{width:clamp(82px,18vw,120px)!important;max-width:17%!important}
+}
 </style>
 <style id="music-label-elite">
 :root{
